@@ -1,0 +1,24 @@
+{
+	"name": "oefenen",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"start": "node backend/server.js"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/DavidToma1/oefenen-js.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/DavidToma1/oefenen-js/issues"
+	},
+	"homepage": "https://github.com/DavidToma1/oefenen-js#readme",
+	"dependencies": {
+		"cors": "^2.8.6",
+		"express": "^5.3.0"
+	}
+}
