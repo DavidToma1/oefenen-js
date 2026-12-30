@@ -4,7 +4,8 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
-		"start": "node backend/server.js"
+		"start": "node backend/server.js",
+		"dev": "nodemon backend/server.js"
 	},
 	"repository": {
 		"type": "git",
@@ -19,6 +20,7 @@
 	"homepage": "https://github.com/DavidToma1/oefenen-js#readme",
 	"dependencies": {
 		"cors": "^2.8.6",
-		"express": "^5.3.0"
+		"express": "^5.3.0",
+		"nodemon": "^3.1.15"
 	}
 }
